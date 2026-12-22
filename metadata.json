@@ -1,0 +1,6 @@
+{
+  "name": "DOOR BELL – Smart Real Estate & Property Investment",
+  "description": "Your Property. Your Investment. Your Future. Explore residential plots, agricultural land, commercial shops, high-rise apartments, studio apartments, and luxury villas across Greater Noida, Noida, Jewar, Vrindavan, Dehradun, Ghaziabad, and South Gurugram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

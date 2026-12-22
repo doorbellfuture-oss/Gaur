@@ -1,0 +1,21 @@
+{
+  "appId": "com.doorbell.realestate",
+  "appName": "DOOR BELL",
+  "webDir": "dist",
+  "server": {
+    "url": "https://ais-pre-hqmwdo5es6z6dlqf34nwko-1045557737247.asia-southeast1.run.app",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0A1628"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#0A1628",
+      "showSpinner": false
+    }
+  }
+}
